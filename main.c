@@ -1,3 +1,4 @@
+// This file is a derivative of https://github.com/nicbarker/clay/blob/1bc5105272884a745a200fee70305723ce6e8e69/examples/clay-official-website/main.c
 #define CLAY_IMPLEMENTATION
 #define CLAY_WASM
 #include "./clay/clay.h"

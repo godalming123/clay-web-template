@@ -3,8 +3,9 @@
 A template to get started with the clay HTML renderer in the browser.
 
 ```sh
-git clone --init https://github.com/godalming123/clay-web-template.git
+git clone https://github.com/godalming123/clay-web-template.git
 cd clay-web-template
+git submodule update --init --depth 1
 ./build.sh
 # start local http server at build
 ```
